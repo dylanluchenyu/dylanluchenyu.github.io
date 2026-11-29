@@ -4,7 +4,7 @@
     "email": "cluba@connect.ust.hk",
     "phone": "+852 62790463",
     "website": "https://dylanluchenyu.github.io",
-    "summary": "Computer Science and Mathematics undergraduate at HKUST. Research interests in statistical machine learning and learning theory. Currently conducting research in reinforcement learning theory under the supervision of Prof. Nian Si.",
+    "summary": "Third-year Computer Science and Mathematics undergraduate at HKUST. Research interests in reinforcement learning and statistical learning theory. Research on distributionally robust reinforcement learning with Prof. Nian Si and context-lumpable bandits with Prof. Zihan Zhang.",
     "location": {
       "city": "Hong Kong",
       "countryCode": "HK",
@@ -48,8 +48,7 @@
         "Multivariable Calculus",
         "Mathematical Analysis",
         "Game Theory",
-        "Topology",
-        "Independent Work (COMP4971D)"
+        "Topology"
       ],
       "notes": [
         "Student Member, The Hong Kong Institution of Engineers (2026-2027)"
@@ -108,6 +107,20 @@
   ],
   "references": [],
   "publications": [
+    {
+      "name": "Optimal Online Regret for Context-Lumpable Bandits",
+      "publisher": "arXiv preprint",
+      "releaseDate": "2026-10-13",
+      "website": "https://arxiv.org/abs/2610.18258",
+      "summary": "Chenyu Lu and Zihan Zhang. Near-optimal regret without knowing the context partition or assuming separation between groups."
+    },
+    {
+      "name": "Distributionally Robust Average-Reward Reinforcement Learning: Finite-Sample Guarantees under Weak Communication",
+      "publisher": "arXiv preprint",
+      "releaseDate": "2026-09-26",
+      "website": "https://arxiv.org/abs/2609.32727",
+      "summary": "Chenyu Lu, Zijun Chen, and Nian Si. A prior-knowledge-free algorithm with finite-sample guarantees for robust average-reward estimation and near-optimal policy learning under weak communication."
+    },
     {
       "name": "ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data",
       "publisher": "arXiv",
@@ -249,7 +262,7 @@
       "supervisors": [
         "Prof. Nian Si"
       ],
-      "description": "Reading papers, developing research ideas, and drafting manuscripts for ongoing research."
+      "description": "Developed a prior-knowledge-free algorithm with finite-sample guarantees for robust average-reward estimation and near-optimal policy learning under weak communication."
     },
     {
       "title": "Independent Work, Web-Fetch Benchmark",

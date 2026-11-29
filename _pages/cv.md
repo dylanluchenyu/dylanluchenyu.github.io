@@ -18,7 +18,7 @@ Education
 * Bachelor of Science in Computer Science & Mathematics, Hong Kong University of Science and Technology, Sep 2024 - Jun 2028
   * CGA: 3.930 / 4.3
   * Major GPA: 4.048 / 4.3, calculated from graded COMP and MATH coursework
-  * Relevant coursework: Data Structures, Computer Organization, Algorithms, Operating Systems, Linear Algebra, Probability, Multivariable Calculus, Mathematical Analysis, Game Theory, Topology, Independent Work (COMP4971D)
+  * Relevant coursework: Data Structures, Computer Organization, Algorithms, Operating Systems, Linear Algebra, Probability, Multivariable Calculus, Mathematical Analysis, Game Theory, Topology
 
 * Student Member, The Hong Kong Institution of Engineers, 2026 - 2027
 
@@ -32,7 +32,7 @@ Research Experience
 ======
 * Research Assistant, Reinforcement Learning and Learning Theory, HKUST, Jun 2026 - Present
   * Supervisor: Prof. Nian Si
-  * Reading papers, developing research ideas, and drafting manuscripts for ongoing research
+  * Developed a prior-knowledge-free algorithm with finite-sample guarantees for robust average-reward estimation and near-optimal policy learning under weak communication
 
 * Independent Work, Web-Fetch Benchmark, HKUST, Jun 2026 - Aug 2026
   * Supervisor: Prof. Qifeng Chen
@@ -53,6 +53,16 @@ Research Experience
 
 Publications
 ======
+* **First-author preprint, 2026**. [arXiv](https://arxiv.org/abs/2610.18258)<br>
+  "Optimal Online Regret for Context-Lumpable Bandits"<br>
+  **Chenyu Lu**, Zihan Zhang.<br>
+  Near-optimal regret without knowing the context partition or assuming separation between groups.
+
+* **First-author preprint, 2026**. [arXiv](https://arxiv.org/abs/2609.32727)<br>
+  "Distributionally Robust Average-Reward Reinforcement Learning: Finite-Sample Guarantees under Weak Communication"<br>
+  **Chenyu Lu**, Zijun Chen, Nian Si.<br>
+  A prior-knowledge-free algorithm with finite-sample guarantees for robust average-reward estimation and near-optimal policy learning under weak communication.
+
 * **Co-author paper, ICLR 2026 (Oral)**. [arXiv](https://arxiv.org/abs/2509.15221)<br>
   "ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data"<br>
   Zhaoyang Liu, Jingjing Xie, ..., **Chenyu Lu**, Yunxiang Mo, ..., Wenhai Wang.<br>

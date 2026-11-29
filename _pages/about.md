@@ -12,13 +12,15 @@ classes: wide
 
 <section class="about-summary">
   <h2>About</h2>
-  <p>I am an undergraduate at the Hong Kong University of Science and Technology, majoring in Computer Science and Mathematics. My research interests are statistical machine learning and learning theory. I currently conduct research in reinforcement learning theory under the supervision of Prof. Nian Si.</p>
+  <p>I am a third-year undergraduate at the Hong Kong University of Science and Technology, majoring in Computer Science and Mathematics. My research interests are reinforcement learning and statistical learning theory. I have worked on distributionally robust reinforcement learning with Prof. Nian Si and context-lumpable bandits with Prof. Zihan Zhang.</p>
 </section>
 
 <span class="anchor" id="news"></span>
 
 # 🔥 News
 
+- *2026.10*: Our preprint, [Optimal Online Regret for Context-Lumpable Bandits](https://arxiv.org/abs/2610.18258), is available on arXiv.
+- *2026.09*: Our preprint, [Distributionally Robust Average-Reward Reinforcement Learning: Finite-Sample Guarantees under Weak Communication](https://arxiv.org/abs/2609.32727), is available on arXiv.
 - *2026.08*: Selected as undergraduate teaching assistant for **COMP4900 Graduation Requirements** at HKUST for Fall 2026.
 - *2026.08*: Completed independent work under **Prof. Qifeng Chen** on a benchmark for evaluating the web-fetch ability of GPT and other large language models.
 - *2026.06*: Began part-time internship with the **Hong Kong Observatory**, working on Low Altitude Economy and aviation-related data/AI topics.
@@ -39,7 +41,7 @@ classes: wide
   Working with Dr. Wallace S. W. Chan's team on Low Altitude Economy and aviation-related subjects, including real-world aviation data analysis and AI applications.
 
 - *Jun 2026 - Present* \| **Research Assistant, Reinforcement Learning and Learning Theory**, HKUST<br>
-  Supervised by Prof. Nian Si. Reading papers, developing research ideas, and drafting manuscripts for ongoing research.
+  Supervised by Prof. Nian Si. Developed a prior-knowledge-free algorithm with finite-sample guarantees for robust average-reward estimation and near-optimal policy learning under weak communication.
 
 - *Jun 2026 - Aug 2026* \| **Independent Work, Web-Fetch Benchmark**, HKUST<br>
   Supervised by Prof. Qifeng Chen. Built a benchmark for evaluating the web-fetch ability of GPT and other large language models.
@@ -62,6 +64,32 @@ classes: wide
 <span class="anchor" id="publications"></span>
 
 # 📚 Publications
+
+<div class="paper-box">
+  <div class="paper-box-text">
+    <p class="paper-links">
+      <a class="paper-link-arxiv" href="https://arxiv.org/abs/2610.18258" target="_blank" rel="noopener">arXiv</a>
+      <a class="paper-link-details" href="/publication/optimal-online-regret-context-lumpable-bandits/">Details</a>
+    </p>
+    <p class="paper-title"><a href="https://arxiv.org/abs/2610.18258" target="_blank" rel="noopener">Optimal Online Regret for Context-Lumpable Bandits</a></p>
+    <p class="paper-authors"><strong>Chenyu Lu</strong>, Zihan Zhang.</p>
+    <p class="paper-meta"><strong>Preprint, 2026</strong></p>
+    <p class="paper-extra">Near-optimal regret without knowing the context partition or assuming separation between groups.</p>
+  </div>
+</div>
+
+<div class="paper-box">
+  <div class="paper-box-text">
+    <p class="paper-links">
+      <a class="paper-link-arxiv" href="https://arxiv.org/abs/2609.32727" target="_blank" rel="noopener">arXiv</a>
+      <a class="paper-link-details" href="/publication/distributionally-robust-average-reward-rl/">Details</a>
+    </p>
+    <p class="paper-title"><a href="https://arxiv.org/abs/2609.32727" target="_blank" rel="noopener">Distributionally Robust Average-Reward Reinforcement Learning: Finite-Sample Guarantees under Weak Communication</a></p>
+    <p class="paper-authors"><strong>Chenyu Lu</strong>, Zijun Chen, Nian Si.</p>
+    <p class="paper-meta"><strong>Preprint, 2026</strong></p>
+    <p class="paper-extra">A prior-knowledge-free algorithm with finite-sample guarantees for robust average-reward estimation and near-optimal policy learning under weak communication.</p>
+  </div>
+</div>
 
 <div class="paper-box">
   <div class="paper-box-text">
