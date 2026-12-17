@@ -112,21 +112,21 @@
       "publisher": "ICLR 2027 (Poster)",
       "releaseDate": "2027",
       "website": "https://arxiv.org/abs/2609.32727",
-      "summary": "Chenyu Lu, Zijun Chen, and Nian Si. A prior-knowledge-free algorithm with finite-sample guarantees for robust average-reward estimation and near-optimal policy learning under weak communication."
+      "summary": "Chenyu Lu, Zijun Chen, and Nian Si."
     },
     {
       "name": "Optimal Online Regret for Context-Lumpable Bandits",
       "publisher": "arXiv preprint",
       "releaseDate": "2026-10-13",
       "website": "https://arxiv.org/abs/2610.18258",
-      "summary": "Chenyu Lu and Zihan Zhang. Near-optimal regret without knowing the context partition or assuming separation between groups."
+      "summary": "Chenyu Lu and Zihan Zhang."
     },
     {
       "name": "ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data",
       "publisher": "arXiv",
       "releaseDate": "2025-09-18",
       "website": "https://arxiv.org/abs/2509.15221",
-      "summary": "Co-authored preprint connected to GUI agent research at HKUST, with contribution focused on large-scale data collection and preprocessing."
+      "summary": "Zhaoyang Liu, Jingjing Xie, ..., Chenyu Lu, Yunxiang Mo, ..., Wenhai Wang."
     }
   ],
   "presentations": [

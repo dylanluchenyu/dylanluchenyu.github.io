@@ -55,18 +55,15 @@ Publications
 ======
 * **ICLR 2027 (Poster)**. [arXiv](https://arxiv.org/abs/2609.32727)<br>
   "Distributionally Robust Average-Reward Reinforcement Learning: Finite-Sample Guarantees under Weak Communication"<br>
-  **Chenyu Lu**, Zijun Chen, Nian Si.<br>
-  A prior-knowledge-free algorithm with finite-sample guarantees for robust average-reward estimation and near-optimal policy learning under weak communication.
+  **Chenyu Lu**, Zijun Chen, Nian Si.
 
 * **Preprint, 2026**. [arXiv](https://arxiv.org/abs/2610.18258)<br>
   "Optimal Online Regret for Context-Lumpable Bandits"<br>
-  **Chenyu Lu**, Zihan Zhang.<br>
-  Near-optimal regret without knowing the context partition or assuming separation between groups.
+  **Chenyu Lu**, Zihan Zhang.
 
 * **Co-author paper, ICLR 2026 (Oral)**. [arXiv](https://arxiv.org/abs/2509.15221)<br>
   "ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data"<br>
-  Zhaoyang Liu, Jingjing Xie, ..., **Chenyu Lu**, Yunxiang Mo, ..., Wenhai Wang.<br>
-  Contribution: data pipeline and cross-platform workflow components in the open-source codebase.
+  Zhaoyang Liu, Jingjing Xie, ..., **Chenyu Lu**, Yunxiang Mo, ..., Wenhai Wang.
 
 Projects
 ======

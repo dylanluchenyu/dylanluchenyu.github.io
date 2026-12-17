@@ -75,7 +75,6 @@ classes: wide
     <p class="paper-title"><a href="https://arxiv.org/abs/2609.32727" target="_blank" rel="noopener">Distributionally Robust Average-Reward Reinforcement Learning: Finite-Sample Guarantees under Weak Communication</a></p>
     <p class="paper-authors"><strong>Chenyu Lu</strong>, Zijun Chen, Nian Si.</p>
     <p class="paper-meta"><strong>ICLR 2027</strong> <span class="paper-meta-highlight">Poster</span></p>
-    <p class="paper-extra">A prior-knowledge-free algorithm with finite-sample guarantees for robust average-reward estimation and near-optimal policy learning under weak communication.</p>
   </div>
 </div>
 
@@ -88,7 +87,6 @@ classes: wide
     <p class="paper-title"><a href="https://arxiv.org/abs/2610.18258" target="_blank" rel="noopener">Optimal Online Regret for Context-Lumpable Bandits</a></p>
     <p class="paper-authors"><strong>Chenyu Lu</strong>, Zihan Zhang.</p>
     <p class="paper-meta"><strong>Preprint, 2026</strong></p>
-    <p class="paper-extra">Near-optimal regret without knowing the context partition or assuming separation between groups.</p>
   </div>
 </div>
 
@@ -102,7 +100,6 @@ classes: wide
     <p class="paper-title"><a href="https://arxiv.org/abs/2509.15221" target="_blank" rel="noopener">ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data</a></p>
     <p class="paper-authors">Zhaoyang Liu, Jingjing Xie, ..., <strong>Chenyu Lu</strong>, Yunxiang Mo, ..., Wenhai Wang.</p>
     <p class="paper-meta"><strong>ICLR 2026</strong> <span class="paper-meta-highlight">Oral</span></p>
-    <p class="paper-extra">Contribution: data pipeline and cross-platform workflow components in the open-source codebase.</p>
   </div>
 </div>
 
