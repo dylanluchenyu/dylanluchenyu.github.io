@@ -53,15 +53,15 @@ Research Experience
 
 Publications
 ======
-* **First-author preprint, 2026**. [arXiv](https://arxiv.org/abs/2610.18258)<br>
-  "Optimal Online Regret for Context-Lumpable Bandits"<br>
-  **Chenyu Lu**, Zihan Zhang.<br>
-  Near-optimal regret without knowing the context partition or assuming separation between groups.
-
-* **First-author preprint, 2026**. [arXiv](https://arxiv.org/abs/2609.32727)<br>
+* **Accepted at ICLR 2027**. [arXiv](https://arxiv.org/abs/2609.32727)<br>
   "Distributionally Robust Average-Reward Reinforcement Learning: Finite-Sample Guarantees under Weak Communication"<br>
   **Chenyu Lu**, Zijun Chen, Nian Si.<br>
   A prior-knowledge-free algorithm with finite-sample guarantees for robust average-reward estimation and near-optimal policy learning under weak communication.
+
+* **Preprint, 2026**. [arXiv](https://arxiv.org/abs/2610.18258)<br>
+  "Optimal Online Regret for Context-Lumpable Bandits"<br>
+  **Chenyu Lu**, Zihan Zhang.<br>
+  Near-optimal regret without knowing the context partition or assuming separation between groups.
 
 * **Co-author paper, ICLR 2026 (Oral)**. [arXiv](https://arxiv.org/abs/2509.15221)<br>
   "ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data"<br>

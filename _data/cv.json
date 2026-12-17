@@ -108,18 +108,18 @@
   "references": [],
   "publications": [
     {
+      "name": "Distributionally Robust Average-Reward Reinforcement Learning: Finite-Sample Guarantees under Weak Communication",
+      "publisher": "Accepted at ICLR 2027",
+      "releaseDate": "2027",
+      "website": "https://arxiv.org/abs/2609.32727",
+      "summary": "Chenyu Lu, Zijun Chen, and Nian Si. A prior-knowledge-free algorithm with finite-sample guarantees for robust average-reward estimation and near-optimal policy learning under weak communication."
+    },
+    {
       "name": "Optimal Online Regret for Context-Lumpable Bandits",
       "publisher": "arXiv preprint",
       "releaseDate": "2026-10-13",
       "website": "https://arxiv.org/abs/2610.18258",
       "summary": "Chenyu Lu and Zihan Zhang. Near-optimal regret without knowing the context partition or assuming separation between groups."
-    },
-    {
-      "name": "Distributionally Robust Average-Reward Reinforcement Learning: Finite-Sample Guarantees under Weak Communication",
-      "publisher": "arXiv preprint",
-      "releaseDate": "2026-09-26",
-      "website": "https://arxiv.org/abs/2609.32727",
-      "summary": "Chenyu Lu, Zijun Chen, and Nian Si. A prior-knowledge-free algorithm with finite-sample guarantees for robust average-reward estimation and near-optimal policy learning under weak communication."
     },
     {
       "name": "ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data",
