@@ -61,7 +61,7 @@ Publications
   "Optimal Online Regret for Context-Lumpable Bandits"<br>
   **Chenyu Lu**, Zihan Zhang.
 
-* **Co-author paper, ICLR 2026 (Oral)**. [arXiv](https://arxiv.org/abs/2509.15221)<br>
+* **ICLR 2026 (Oral)**. [arXiv](https://arxiv.org/abs/2509.15221)<br>
   "ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data"<br>
   Zhaoyang Liu, Jingjing Xie, ..., **Chenyu Lu**, Yunxiang Mo, ..., Wenhai Wang.
 
