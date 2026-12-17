@@ -6,9 +6,9 @@ status: accepted
 permalink: /publication/distributionally-robust-average-reward-rl/
 excerpt: "A prior-knowledge-free algorithm with finite-sample guarantees for robust average-reward estimation and near-optimal policy learning under weak communication."
 date: 2026-12-17
-venue: "ICLR 2027"
+venue: "ICLR 2027 (Poster)"
 paperurl: "https://arxiv.org/abs/2609.32727"
-citation: "Lu, Chenyu, Zijun Chen, and Nian Si. (2027). Distributionally Robust Average-Reward Reinforcement Learning: Finite-Sample Guarantees under Weak Communication. International Conference on Learning Representations (ICLR), accepted."
+citation: "Lu, Chenyu, Zijun Chen, and Nian Si. (2027). Distributionally Robust Average-Reward Reinforcement Learning: Finite-Sample Guarantees under Weak Communication. ICLR 2027 (Poster)."
 ---
 
 **Chenyu Lu**, Zijun Chen, Nian Si.

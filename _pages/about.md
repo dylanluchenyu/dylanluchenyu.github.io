@@ -19,7 +19,7 @@ classes: wide
 
 # 🔥 News
 
-- *2026.12*: Our paper on [distributionally robust average-reward reinforcement learning](https://arxiv.org/abs/2609.32727) was accepted to **ICLR 2027**.
+- *2026.12*: Our paper on [distributionally robust average-reward reinforcement learning](https://arxiv.org/abs/2609.32727) was accepted to **ICLR 2027 (Poster)**.
 - *2026.10*: Our preprint, [Optimal Online Regret for Context-Lumpable Bandits](https://arxiv.org/abs/2610.18258), is available on arXiv.
 - *2026.09*: Our preprint, [Distributionally Robust Average-Reward Reinforcement Learning: Finite-Sample Guarantees under Weak Communication](https://arxiv.org/abs/2609.32727), is available on arXiv.
 - *2026.08*: Selected as undergraduate teaching assistant for **COMP4900 Graduation Requirements** at HKUST for Fall 2026.
@@ -74,7 +74,7 @@ classes: wide
     </p>
     <p class="paper-title"><a href="https://arxiv.org/abs/2609.32727" target="_blank" rel="noopener">Distributionally Robust Average-Reward Reinforcement Learning: Finite-Sample Guarantees under Weak Communication</a></p>
     <p class="paper-authors"><strong>Chenyu Lu</strong>, Zijun Chen, Nian Si.</p>
-    <p class="paper-meta"><strong>Accepted at ICLR 2027</strong></p>
+    <p class="paper-meta"><strong>ICLR 2027</strong> <span class="paper-meta-highlight">Poster</span></p>
     <p class="paper-extra">A prior-knowledge-free algorithm with finite-sample guarantees for robust average-reward estimation and near-optimal policy learning under weak communication.</p>
   </div>
 </div>

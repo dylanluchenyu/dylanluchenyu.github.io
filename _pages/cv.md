@@ -53,7 +53,7 @@ Research Experience
 
 Publications
 ======
-* **Accepted at ICLR 2027**. [arXiv](https://arxiv.org/abs/2609.32727)<br>
+* **ICLR 2027 (Poster)**. [arXiv](https://arxiv.org/abs/2609.32727)<br>
   "Distributionally Robust Average-Reward Reinforcement Learning: Finite-Sample Guarantees under Weak Communication"<br>
   **Chenyu Lu**, Zijun Chen, Nian Si.<br>
   A prior-knowledge-free algorithm with finite-sample guarantees for robust average-reward estimation and near-optimal policy learning under weak communication.

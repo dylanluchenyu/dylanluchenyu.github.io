@@ -109,7 +109,7 @@
   "publications": [
     {
       "name": "Distributionally Robust Average-Reward Reinforcement Learning: Finite-Sample Guarantees under Weak Communication",
-      "publisher": "Accepted at ICLR 2027",
+      "publisher": "ICLR 2027 (Poster)",
       "releaseDate": "2027",
       "website": "https://arxiv.org/abs/2609.32727",
       "summary": "Chenyu Lu, Zijun Chen, and Nian Si. A prior-knowledge-free algorithm with finite-sample guarantees for robust average-reward estimation and near-optimal policy learning under weak communication."
